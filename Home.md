@@ -1,5 +1,6 @@
 # Hardware Documentation
-
+## Quick links
+[Hardware requirements](https://github.com/DVA490-474-Project-Course/SSL-Hardware-Development/wiki/Hardware-requirements)
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [System Overview](#system-overview)
