@@ -1,7 +1,5 @@
 
 # Hardware Documentation
-## Quick links
-- [Hardware requirements](Hardware/Requirements.md)
 
 ## Table of Contents
 1. [Introduction](#introduction)
@@ -22,10 +20,10 @@ Provide a brief overview of the hardware, its purpose, and the target users.
 Describe the system architecture, main features, and working principles.
 
 ## Components
-See **[BOM](../../BOM/)** for a full list of components.
+See **[BOM](https://github.com/DVA490-474-Project-Course/SSL-Hardware-Development/tree/new_structure/BOM)** for a full list of components.
 ### List of Major Components
-- **[BLDC Motor](Hardware/Components/Motor_Wheel.md)**
-- **[Electronics Speed Controller (ESC)](Hardware/Components/ESC.md)**
+- **[BLDC Motor](https://github.com/DVA490-474-Project-Course/SSL-Hardware-Development/wiki/Motor_Wheel)**
+- **[Electronics Speed Controller (ESC)](https://github.com/DVA490-474-Project-Course/SSL-Hardware-Development/wiki/ESC)**
   
 ## Schematics & Diagrams
 Include diagrams for electrical circuits, mechanical layout, and connectivity.
