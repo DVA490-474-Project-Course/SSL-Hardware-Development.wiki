@@ -1,4 +1,6 @@
 # Motor for the Wheels
+
+The DF45L024048-A is a brushless direct current motor (BLDC). It has integrated hall sensors spaced 120 degrees apart which is used to activate the gate drivers.
 ## Info
 
 - **Name**: **[DF45L024048-A](https://www.nanotec.com/eu/en/products/1786-df45l024048-a)**
@@ -20,8 +22,4 @@
 | **Outer Diameter**             | 45 mm                             |
 | **Length**                     | 48 mm                             |
 | **Encoder Option**             | Hall sensors                      |
-| **Protection Class**           | IP40                              |
 
-## Reason
-This component provides a good tradeoff between torque, RPM and price.
-Ideally we would want a high torque at low speeds for fast acceleration and high RPM. This motor provides a sufficient torque at low speeds but can still reach high RPM values.
