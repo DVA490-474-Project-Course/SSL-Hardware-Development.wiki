@@ -11,7 +11,7 @@ The Electronic Speed Controller (ESC) is necessary to control the BLDC motors us
    - Ability to configure acceleration curves and braking is necessary
 
 3. **Communication Interface**
-   - The ESCs should accept control inputs from an NUCLEO-H723ZG (e.g. PWM, UART, I2C)
+   - The ESCs should accept control inputs from an [NUCLEO-H723ZG](https://github.com/DVA490-474-Project-Course/SSL-Hardware-Development/wiki/Microcontroller) (e.g. PWM, UART, CAN)
    - The ESC should provide feedback which can be used to improve the control precision. (e.g. EMF)
 
 4. **Motor Compatibility**:  
@@ -26,23 +26,21 @@ The Electronic Speed Controller (ESC) is necessary to control the BLDC motors us
    - Integrated Battery Eliminator Circuit (BEC), needed to power electronics.
    - Efficient power usage to maximize battery life.
 
-## **[DF45L024048-A](https://www.nanotec.com/eu/en/products/1786-df45l024048-a)**
+## **[B-G431B-ESC1](https://www.st.com/en/evaluation-tools/b-g431b-esc1.html)**
 
 | **Specification**              | **Value**                          |
 |---------------------------------|------------------------------------|
-| **Motor Type**                 | Brushless DC (BLDC), Outer Rotor  |
-| **Nominal Voltage**            | 24 V                              |
-| **Rated Current**              | 6.4 A                             |
-| **Nominal Power**              | 151 W                             |
-| **Rated Speed**                | 3175 rpm                          |
-| **Torque Constant (Kt)**       | 0.045 Nm/A                        |
-| **Resistance**                 | 1.2 Ω                             |
-| **Inductance**                 | 0.4 mH                            |
-| **Rotor Inertia**              | 13 g·cm²                          |
-| **Weight**                     | 320 g                             |
-| **Shaft Diameter**             | 5 mm                              |
-| **Outer Diameter**             | 45 mm                             |
-| **Length**                     | 48 mm                             |
-| **Encoder Option**             | Hall sensors                      |
-| **Protection Class**           | IP40                              |
+| **Microcontroller**            | STM32G431CB (32-bit ARM Cortex-M4)|
+| **Voltage Range**              | 8 V to 28 V                     |
+| **Continuous Current**         | Up to 15 A                        |
+| **Peak Current**               | 40 A                              |
+| **Motor Type**                 | Brushless DC (BLDC)               |
+| **Control Algorithm**          | Field-Oriented Control (FOC) & 6 step commutation      |
+| **PWM Frequency**              | Configurable, up to 100 kHz        |
+| **Communication Interfaces**   | UART, CAN, PWM|
+| **Sensor Compatibility**       | Hall sensors, Encoder, Sensorless |
+| **Dimensions**                 | 30 mm x 41 mm                     |
+| **Weight**                     | Approx. 9.2 g                      |
+| **Programming Options**        | ST-Link Debugger, STM32CubeIDE    |
+| **Protection Features**        | Overcurrent, Overvoltage, Overtemperature |
 
