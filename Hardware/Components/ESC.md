@@ -11,11 +11,11 @@ The Electronic Speed Controller (ESC) is necessary to control the BLDC motors us
    - Ability to configure acceleration curves and braking is necessary
 
 3. **Communication Interface**
-   - The ESCs should accept control inputs from an ESP32-WROVER-IE (e.g. PWM, UART, SPI)
+   - The ESCs should accept control inputs from an NUCLEO-H723ZG (e.g. PWM, UART, I2C)
    - The ESC should provide feedback which can be used to improve the control precision. (e.g. EMF)
 
 4. **Motor Compatibility**:  
-   - Compatible with brushless motors (Turnigy Multistar 4225-610KV).
+   - Compatible with brushless motors ([DF45L024048-A](https://github.com/DVA490-474-Project-Course/SSL-Hardware-Development/wiki/Motor_Wheel)).
    - Voltage and current ratings meet or exceed motor specifications.
 
 5. **Physical Size and Weight**:  
@@ -26,23 +26,23 @@ The Electronic Speed Controller (ESC) is necessary to control the BLDC motors us
    - Integrated Battery Eliminator Circuit (BEC), needed to power electronics.
    - Efficient power usage to maximize battery life.
 
-## **[Aerostar 30A RVS G2](https://hobbyking.com/en_us/aerostar-30a-rvs-g2-32bit-2-4s-electronic-speed-controller-w-reverse-function-4a-5-6v-sbec.html)**
+## **[DF45L024048-A](https://www.nanotec.com/eu/en/products/1786-df45l024048-a)**
 
-| **Specification**                  | **Value**                                    |
-|-------------------------------------|----------------------------------------------|
-| **Max Continuous Current**          | 30A                                         |
-| **Burst Current (10s)**             | 40A                                         |
-| **Input Voltage**                   | 2-4S LiPo (7.4V - 14.8V)                    |
-| **BEC Output**                      | 5-6V / 4A (Switchable)                      |
-| **Microprocessor**                  | 32-bit                                      |
-| **Throttle Range**                  | 1100-1940µs                                 |
-| **Weight**                          | 33g                                         |
-| **Dimensions**                      | 46mm x 24mm x 12mm                          |
-| **Motor Type Compatibility**        | Brushless motors                            |
-| **Programming Options**             | Via transmitter or optional programming card |
-| **Reverse Function**                | Yes                                         |
-| **BEC Type**                        | SBEC (Switch Mode)                          |
-| **PWM Frequency**                   | 24kHz                                       |
-| **Firmware**                        | Proprietary (Aerostar G2)                   |
-| **Max Efficiency**                  | 90%+                                        |
+| **Specification**              | **Value**                          |
+|---------------------------------|------------------------------------|
+| **Motor Type**                 | Brushless DC (BLDC), Outer Rotor  |
+| **Nominal Voltage**            | 24 V                              |
+| **Rated Current**              | 6.4 A                             |
+| **Nominal Power**              | 151 W                             |
+| **Rated Speed**                | 3175 rpm                          |
+| **Torque Constant (Kt)**       | 0.045 Nm/A                        |
+| **Resistance**                 | 1.2 Ω                             |
+| **Inductance**                 | 0.4 mH                            |
+| **Rotor Inertia**              | 13 g·cm²                          |
+| **Weight**                     | 320 g                             |
+| **Shaft Diameter**             | 5 mm                              |
+| **Outer Diameter**             | 45 mm                             |
+| **Length**                     | 48 mm                             |
+| **Encoder Option**             | Hall sensors                      |
+| **Protection Class**           | IP40                              |
 
