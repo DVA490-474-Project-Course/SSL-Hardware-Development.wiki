@@ -2,18 +2,17 @@
 
 ## Wheels
 
+
 ### Components
-1x Wheel front
 
-1x Wheel back
-
-20x steel pins, 8x2.5mm
-
-40x nylon washers, 2.5mm ID
-
-20x TPE bearings
-
-20x X-rings
+| Item                   | Amount   |
+| :----------------      | -------: |
+| Wheel front            |   1      |
+| Wheel back             |   1      |
+| Steel pin              |   20     |
+| X-ring                 |   20     |
+| TPE bearing            |   20     |
+| Nylon washer           |   40     |
 
 ### Assembly Instructions
 Step-by-step instructions for assembling the wheel. Recommended tools: Tweezers, cylindrical base.
@@ -48,19 +47,23 @@ Step-by-step instructions for assembling the wheel. Recommended tools: Tweezers,
 ## Drive assembly
 ### Components
 
-1x Wheel with hub
-
-1x Pillow Block
-
-1x Wheel motor
-
-1x Lagerbock
-
-5x short M3 screws
-
-2x short M4 screws
+| Item               | Amount   |
+| :----------------  | -------: |
+| Wheel with hub     |   1      |
+| Pillow block       |   1      |
+| Wheel motor        |   1      |
+| Lagerbock          |   1      |
+| M3 Screw           |   5      |
+| M4 Screw           |   2      |
 
 Optionally for encoder sensor:
+
+| Item                   | Amount   |
+| :----------------      | -------: |
+| Encoder disk            |   1      |
+| Encoder backing         |   1      |
+| Encoder holder with nut |   20     |
+
 
 1x Encoder disk
 
