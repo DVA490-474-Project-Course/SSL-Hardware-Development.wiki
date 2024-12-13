@@ -7,11 +7,6 @@
 3. [Components](#components)
 4. [Schematics & Diagrams](#schematics--diagrams)
 5. [Assembly Instructions](#assembly-instructions)
-6. [Operation](#operation)
-7. [Maintenance & Troubleshooting](#maintenance--troubleshooting)
-8. [Compliance & Safety](#compliance--safety)
-9. [Changelog](#changelog)
-10. [References](#references)
 
 ## Introduction
 Welcome to the wiki page for the course in DVA490. This years iteration of the project focused on developing an omnidirectional robot. This wiki page will serve as documentation for our robot, the hardware used and how it is assembled streamlining the integration for future improvements of the compoenents. 
