@@ -24,7 +24,8 @@ step-by-step instructions for assembling the wheel. Reccomended tools: Tweezers,
 ![PXL_20241213_111549103](https://github.com/user-attachments/assets/9f051895-6f4d-43a5-8a49-80172d622fe7)
 
 3. thread the bearing onto the steel pin.
-![PXL_20241213_111606786](https://github.com/user-attachments/assets/802a6329-0988-4c1e-b4a1-878aac36bf4c)
+![PXL_20241213_134316703](https://github.com/user-attachments/assets/aacf45ac-8f76-4386-8c54-cff47682f7e2)
+
 
 4. place the X-ring onto the bearing.
 ![PXL_20241213_111629265 MP](https://github.com/user-attachments/assets/5dec16a7-cc6b-442c-b67c-18365422aa4f)
