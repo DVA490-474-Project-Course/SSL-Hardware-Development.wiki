@@ -16,29 +16,29 @@
 20x X-rings
 
 ### Assembly Instructions
-step-by-step instructions for assembling the wheel. Reccomended tools: Tweezers, cylindrical base.
-1. Get the items:
+Step-by-step instructions for assembling the wheel. Recommended tools: Tweezers, cylindrical base.
+1. Items:
 ![PXL_20241213_111533041](https://github.com/user-attachments/assets/3ad91ab1-f3e6-4af6-bfe7-e19f79bae64a)
 
-2. place a wheel back onto a cylindrical base with clearance for the sub wheel slots.
+2. Place a wheel back onto a cylindrical base with clearance for the sub wheel slots.
 ![PXL_20241213_111549103](https://github.com/user-attachments/assets/9f051895-6f4d-43a5-8a49-80172d622fe7)
 
-3. thread the bearing onto the steel pin.
+3. Thread the bearing onto the steel pin.
 ![PXL_20241213_134316703](https://github.com/user-attachments/assets/aacf45ac-8f76-4386-8c54-cff47682f7e2)
 
 
-4. place the X-ring onto the bearing.
+4. Place the X-ring onto the bearing.
 ![PXL_20241213_111629265 MP](https://github.com/user-attachments/assets/5dec16a7-cc6b-442c-b67c-18365422aa4f)
 
-5. place 1 nylon washer on each side of the X-ring.
+5. Place 1 nylon washer on each side of the X-ring.
 ![PXL_20241213_111719146](https://github.com/user-attachments/assets/365fb004-3b19-48f4-be55-f715509d59b9)
 
-6. carefully place the subwheel assembly into one of the slots, ensuring that the washers stay in line with the X-ring.
+6. Carefully place the subwheel assembly into one of the slots, ensuring that the washers stay in line with the X-ring.
 ![PXL_20241213_111750823](https://github.com/user-attachments/assets/b66a048d-7ef9-4fd5-95aa-c4654aaf4541)
 
-7. repeat this process for all 20 subwheels. This needs to be done methodically so the already placed sub wheels don't fall off, since there is nothing keeping them in place.
-8. once all 20 sub wheels are in place, line up the holes of the wheel front with the holes of the wheel back, and press into place. There will probably be resistance from the nylon washers, so gently push on the washers from the side until the front and back can be pushed together.
-9. while holding onto the wheel to keep them together, screw the wheel together with the hub to ensure that the sub wheels are securely in place.
+7. Repeat this process for all 20 subwheels. This needs to be done methodically so the already placed sub wheels don't fall off, since there is nothing keeping them in place.
+8. Once all 20 sub wheels are in place, line up the holes of the wheel front with the holes of the wheel back, and press into place. There will probably be resistance from the nylon washers, so gently push on the washers from the side until the front and back can be pushed together.
+9. While holding onto the wheel to keep them together, screw the wheel together with the hub to ensure that the sub wheels are securely in place.
 ![PXL_20241213_112826071](https://github.com/user-attachments/assets/c8110975-4d7f-41c0-adef-a630ed145206)
 ![PXL_20241213_112835032](https://github.com/user-attachments/assets/07ba0948-0a0d-471c-8a38-5f0a30416fef)
 
@@ -46,7 +46,7 @@ step-by-step instructions for assembling the wheel. Reccomended tools: Tweezers,
 
 
 ## Drive assembly
-## Components
+### Components
 
 1x Wheel with hub
 
@@ -54,26 +54,23 @@ step-by-step instructions for assembling the wheel. Reccomended tools: Tweezers,
 
 1x Wheel motor
 
-1x Lagerblock
+1x Lagerbock
 
 5x short M3 screws
 
 2x short M4 screws
 
-optionally for encoder sensor:
+Optionally for encoder sensor:
 
-1x encoder disk
+1x Encoder disk
 
-1x encoder backing
+1x Encoder backing
 
-1x encoder holder with nut
-
-
-images
-
+1x Encoder holder with nut
 
 ### Assembly Instructions
-step-by-step instructions for assembling the wheel. Needed tools: torx key
+
+Step-by-step instructions for assembling the wheel. Needed tools: depending on the screw, we use torx.
 
 1. Items: 
 ![PXL_20241213_122709231](https://github.com/user-attachments/assets/b2c8e899-ec00-496a-b830-4728cc491fdf)
@@ -81,7 +78,7 @@ step-by-step instructions for assembling the wheel. Needed tools: torx key
 2. Place the lagerblock so that the holes line up with the motor holes.
 ![PXL_20241213_122733675](https://github.com/user-attachments/assets/c91f8c00-115f-4423-ad65-b073f056baa3)
 
-3. screw in 3 short M3 screws.
+3. Screw in 3 short M3 screws.
 ![PXL_20241213_122934181](https://github.com/user-attachments/assets/48dccbc5-bc69-45ec-8688-a6daa3fb1298)
 
 4. Place the pillowblock on top of the lagerbock.
@@ -99,5 +96,5 @@ step-by-step instructions for assembling the wheel. Needed tools: torx key
 8. The pillow block can now be fastened and the lagerbock screws can also be fully fastened.
 ![PXL_20241213_123639847](https://github.com/user-attachments/assets/953e7f02-0144-4491-a4b8-3b2815660ff9)
 
-9. do the same for the 3 remaining drive assemblies.
+9. Do the same for the 3 remaining drive assemblies.
 ![PXL_20241213_123648480](https://github.com/user-attachments/assets/b383ee1e-71ed-4461-8b83-106d33c236a1)
