@@ -1,4 +1,4 @@
-# Motor for the Wheels
+# Microcontroller
 ## Info
 
 - **Name**: [NUCLEO-H723ZG](https://www.st.com/en/evaluation-tools/nucleo-h723zg.html)
@@ -19,6 +19,3 @@
 | **Weight**                    | Approximately 100 g                                                                                                                                      |
 | **Supported IDEs**            | - STM32CubeIDE<br>- IAR Embedded Workbench®<br>- MDK-ARM                                                                                                 |
 | **Additional Features**       | - 32.768 kHz crystal oscillator<br>- Free software libraries and examples available with STM32Cube MCU Package                                            |
-## Reason
-This component provides a good tradeoff between torque, RPM and price.
-Ideally we would want a high torque at low speeds for fast acceleration and high RPM. This motor provides a sufficient torque at low speeds but can still reach high RPM values.
